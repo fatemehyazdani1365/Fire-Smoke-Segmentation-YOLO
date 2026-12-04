@@ -1,0 +1,3 @@
+﻿,Precision,Recall,mAP50,mAP50_95,F1
+exp1_yolov8n-seg,0.883,0.936,0.926,0.785,0.909
+exp2_yolov8s-seg,0.884,0.961,0.927,0.789,0.921

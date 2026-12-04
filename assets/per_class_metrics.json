@@ -1,0 +1,12 @@
+{
+  "exp1_yolov8n-seg": {
+    "fire": 0.93,
+    "other": 0.741,
+    "smoke": 0.979
+  },
+  "exp2_yolov8s-seg": {
+    "fire": 0.937,
+    "other": 0.746,
+    "smoke": 0.982
+  }
+}
